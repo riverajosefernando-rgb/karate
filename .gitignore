@@ -9,4 +9,8 @@
 # Editor-based HTTP Client requests
 /httpRequests/
 
-/.idea/
+.idea/
+*.iws
+*.iml
+*.ipr
+build/
